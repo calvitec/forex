@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1762315638,
+        "bureau_id": 3,
+        "amount": 100,
+        "from": "USD",
+        "to": "KES",
+        "converted": 15180,
+        "service_fee": 2,
+        "phone": "0790578283",
+        "status": "completed",
+        "timestamp": "2025-11-05T05:07:18+01:00"
+    }
+]
